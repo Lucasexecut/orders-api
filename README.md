@@ -60,6 +60,13 @@ Arquitetura em camadas dentro de um único projeto. Para produção faria sentid
 - SQL Server (local ou Docker)
 - RabbitMQ (opcional)
 
+
+## Como clonar
+
+bashgit clone https://github.com/Lucasexecut/orders-api.git
+cd orders-api
+  
+
 ## Configuração
 
 Edite `appsettings.json` com a connection string do teu ambiente.
